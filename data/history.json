@@ -182,5 +182,17 @@
       "https://twitter.com/RealAstropulse/status/2126119408997466389",
       "http://arxiv.org/abs/2611.34934v1"
     ]
+  },
+  {
+    "date": "2026-11-29",
+    "title": "claude-context-leak-bench - Multi-user session leakage evaluator for Claude agents",
+    "repo_name": "claude-context-leak-bench",
+    "one_liner": "A CLI tool that simulates multi-user prompt streams against shared Anthropic Claude agent sessions to detect cross-tenant memory leakage, secret exposure, and tool hijacking.",
+    "engine": "llm",
+    "fit": 8,
+    "sources": [
+      "http://arxiv.org/abs/2611.34920v1",
+      "https://xinyadu.github.io/blog/claude-code-sabotage.html"
+    ]
   }
 ]
