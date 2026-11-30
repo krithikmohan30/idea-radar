@@ -194,5 +194,17 @@
       "http://arxiv.org/abs/2611.34920v1",
       "https://xinyadu.github.io/blog/claude-code-sabotage.html"
     ]
+  },
+  {
+    "date": "2026-11-30",
+    "title": "Claude MultiVerse Benchmark Dashboard – Live tool-use evaluation app",
+    "repo_name": "claude-multiverse-dashboard",
+    "one_liner": "A Streamlit dashboard that runs the MultiVerse tool‑use benchmark against Claude and shows real‑time pass/fail scores for developers.",
+    "engine": "llm",
+    "fit": 7,
+    "sources": [
+      "http://arxiv.org/abs/2611.37957v1",
+      "https://twitter.com/AndrewCurran_/status/2127127873802911864"
+    ]
   }
 ]
