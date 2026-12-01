@@ -206,5 +206,17 @@
       "http://arxiv.org/abs/2611.37957v1",
       "https://twitter.com/AndrewCurran_/status/2127127873802911864"
     ]
+  },
+  {
+    "date": "2026-12-01",
+    "title": "Claude Sabotage Detector – Streamlit app for refusal & jailbreak flagging",
+    "repo_name": "claude-sabotage-detector",
+    "one_liner": "A tiny Streamlit UI that lets developers paste Claude prompts and instantly see if the response was a refusal, policy breach, or potential jailbreak.",
+    "engine": "llm",
+    "fit": 7,
+    "sources": [
+      "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
+      "http://arxiv.org/abs/2611.41910v1"
+    ]
   }
 ]
