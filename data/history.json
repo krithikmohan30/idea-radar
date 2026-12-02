@@ -218,5 +218,17 @@
       "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
       "http://arxiv.org/abs/2611.41910v1"
     ]
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Claude vs Open‑Weight LLM Agent Playground – 30‑sec side‑by‑side demo",
+    "repo_name": "claude-openweight-playground",
+    "one_liner": "A Streamlit app that lets users chat with Claude and an open‑weight LLM on the same prompt, showing latency, token usage and tool‑use success.",
+    "engine": "llm",
+    "fit": 7,
+    "sources": [
+      "https://www.aboutamazon.com/amazon-ergo",
+      "https://github.com/DeadInternetStudios/100x-engineer-skill"
+    ]
   }
 ]
