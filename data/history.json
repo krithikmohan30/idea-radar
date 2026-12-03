@@ -230,5 +230,17 @@
       "https://www.aboutamazon.com/amazon-ergo",
       "https://github.com/DeadInternetStudios/100x-engineer-skill"
     ]
+  },
+  {
+    "date": "2026-12-03",
+    "title": "Claude PQ Advisor – CLI for post‑quantum crypto migration",
+    "repo_name": "claude-pq-advisor",
+    "one_liner": "A Python CLI that scans a codebase for legacy crypto primitives and uses Claude to generate safe post‑quantum replacements, outputting a ready‑to‑apply diff.",
+    "engine": "llm",
+    "fit": 7,
+    "sources": [
+      "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "https://dev.to/hiper2d/what-to-do-when-users-create-multiple-accounts-to-abuse-your-ai-3mb2"
+    ]
   }
 ]
