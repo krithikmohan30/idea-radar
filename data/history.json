@@ -242,5 +242,17 @@
       "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
       "https://dev.to/hiper2d/what-to-do-when-users-create-multiple-accounts-to-abuse-your-ai-3mb2"
     ]
+  },
+  {
+    "date": "2026-12-04",
+    "title": "agent-image-sanitizer - Visual PII and Metadata Redaction for Claude Vision",
+    "repo_name": "agent-image-sanitizer",
+    "one_liner": "CLI and SDK middleware that strips hidden WebP alpha layers, EXIF data, and visual PII before images are sent to Claude Vision.",
+    "engine": "llm",
+    "fit": 8,
+    "sources": [
+      "https://octet-stream.net/b/scb/2026-11-29-take-care-redacting-webp-images.html",
+      "https://github.com/gary23w/f-ck_data_brokers"
+    ]
   }
 ]
