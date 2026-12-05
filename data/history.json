@@ -254,5 +254,17 @@
       "https://octet-stream.net/b/scb/2026-11-29-take-care-redacting-webp-images.html",
       "https://github.com/gary23w/f-ck_data_brokers"
     ]
+  },
+  {
+    "date": "2026-12-05",
+    "title": "ClaudeCode VS Code Extension – Free Claude‑powered coding assistant",
+    "repo_name": "claudecode-vscode-extension",
+    "one_liner": "A lightweight VS Code extension that brings Claude’s conversational coding help into the editor, letting developers get AI suggestions without paying for proprietary agents.",
+    "engine": "llm",
+    "fit": 7,
+    "sources": [
+      "https://dev.to/necoz/i-built-a-vs-code-extension-to-replace-paid-ai-coding-agents-by-exploiting-free-chatbots-366d",
+      "https://www.noemamag.com/intellectual-debt-after-generative-ai/"
+    ]
   }
 ]
