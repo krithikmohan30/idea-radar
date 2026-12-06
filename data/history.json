@@ -266,5 +266,17 @@
       "https://dev.to/necoz/i-built-a-vs-code-extension-to-replace-paid-ai-coding-agents-by-exploiting-free-chatbots-366d",
       "https://www.noemamag.com/intellectual-debt-after-generative-ai/"
     ]
+  },
+  {
+    "date": "2026-12-06",
+    "title": "agent-human-escalator - CA AB 29278 Compliant Handoff Middleware for Claude Agents",
+    "repo_name": "agent-human-escalator",
+    "one_liner": "A Python SDK wrapper and Streamlit inspector that intercepts Claude agent tool sessions to guarantee regulatory human-in-the-loop escalation.",
+    "engine": "llm",
+    "fit": 9,
+    "sources": [
+      "https://calmatters.digitaldemocracy.org/bills/b-29278",
+      "https://dev.to/sylwia-lask/everyone-can-code-now-8-tips-for-becoming-a-senior-developer-in-the-ai-era-3ig8"
+    ]
   }
 ]
