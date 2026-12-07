@@ -278,5 +278,17 @@
       "https://calmatters.digitaldemocracy.org/bills/b-29278",
       "https://dev.to/sylwia-lask/everyone-can-code-now-8-tips-for-becoming-a-senior-developer-in-the-ai-era-3ig8"
     ]
+  },
+  {
+    "date": "2026-12-07",
+    "title": "LLM UI Linter – Spot anti‑patterns in LLM‑powered interfaces",
+    "repo_name": "llm-ui-linter",
+    "one_liner": "A CLI that scans Streamlit or Next.js LLM UI codebases and flags common usability and safety anti‑patterns for developers.",
+    "engine": "llm",
+    "fit": 8,
+    "sources": [
+      "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "https://www.potluria.com/blog/local-models-are-good-enough-now"
+    ]
   }
 ]
