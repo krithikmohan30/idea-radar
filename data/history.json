@@ -290,5 +290,17 @@
       "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
       "https://www.potluria.com/blog/local-models-are-good-enough-now"
     ]
+  },
+  {
+    "date": "2026-12-08",
+    "title": "Claude Quest – Adaptive Text Adventure Game",
+    "repo_name": "claude-quest-adaptive-adventure",
+    "one_liner": "A Streamlit‑based AI‑driven choose‑your‑own‑adventure that learns your play style via Claude tool‑use.",
+    "engine": "llm",
+    "fit": 7,
+    "sources": [
+      "https://dev.to/necoz/i-wanted-to-build-something-using-ai-so-i-made-a-ninja-game-that-learns-from-you-2dpn",
+      "https://news.ycombinator.com/item?id=50797973"
+    ]
   }
 ]
