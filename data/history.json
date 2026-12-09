@@ -302,5 +302,17 @@
       "https://dev.to/necoz/i-wanted-to-build-something-using-ai-so-i-made-a-ninja-game-that-learns-from-you-2dpn",
       "https://news.ycombinator.com/item?id=50797973"
     ]
+  },
+  {
+    "date": "2026-12-09",
+    "title": "sculpy – instant 3D model generator for Claude‑driven agents",
+    "repo_name": "sculpy-agent-assets",
+    "one_liner": "Turn a natural‑language prompt into a ready‑to‑use 3D mesh with a single CLI call and preview it instantly in the browser.",
+    "engine": "llm",
+    "fit": 7,
+    "sources": [
+      "https://github.com/wrong-nebula/sculta",
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+    ]
   }
 ]
