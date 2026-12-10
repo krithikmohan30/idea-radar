@@ -314,5 +314,17 @@
       "https://github.com/wrong-nebula/sculta",
       "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
     ]
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Claude Trade Idea Generator – Instant AI‑driven stock rationale",
+    "repo_name": "claude-trade-idea",
+    "one_liner": "A Streamlit app that lets anyone type a ticker and instantly receives a concise, Claude‑crafted trade thesis with a live price chart.",
+    "engine": "llm",
+    "fit": 7,
+    "sources": [
+      "https://github.com/RitOnchain/awesome-claude-trading",
+      "https://dev.to/maame-codes/be-honest-how-much-of-your-code-did-ai-write-in-2026-i-asked-a-room-full-of-developers-first-58n1"
+    ]
   }
 ]
