@@ -326,5 +326,17 @@
       "https://github.com/RitOnchain/awesome-claude-trading",
       "https://dev.to/maame-codes/be-honest-how-much-of-your-code-did-ai-write-in-2026-i-asked-a-room-full-of-developers-first-58n1"
     ]
+  },
+  {
+    "date": "2026-12-11",
+    "title": "Claude Prompt Injection Guard – CLI detector",
+    "repo_name": "claude-prompt-injection-guard",
+    "one_liner": "A tiny CLI that scans Claude tool‑use traces for prompt‑injection attempts and outputs a sanitized version for developers.",
+    "engine": "llm",
+    "fit": 7,
+    "sources": [
+      "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+      "https://dev.to/gramli/more-tests-less-confidence-unit-testing-in-the-ai-age-40gp"
+    ]
   }
 ]
