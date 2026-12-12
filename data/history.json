@@ -338,5 +338,17 @@
       "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
       "https://dev.to/gramli/more-tests-less-confidence-unit-testing-in-the-ai-age-40gp"
     ]
+  },
+  {
+    "date": "2026-12-12",
+    "title": "stat-hallucination-checker: Statistical Fake-Data Auditor for AI Papers",
+    "repo_name": "stat-hallucination-checker",
+    "one_liner": "A CLI and Streamlit tool that parses technical papers for numerical tables, runs statistical anomaly tests, and uses Claude API to flag hallucinated data.",
+    "engine": "llm",
+    "fit": 7,
+    "sources": [
+      "https://blacklight.science/posts/papers-report-rng-data",
+      "https://dev.to/necoz/should-ai-argue-small-claims-cases-16-ai-agents-wanted-receipts-2chj"
+    ]
   }
 ]
