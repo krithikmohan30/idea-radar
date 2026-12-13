@@ -350,5 +350,17 @@
       "https://blacklight.science/posts/papers-report-rng-data",
       "https://dev.to/necoz/should-ai-argue-small-claims-cases-16-ai-agents-wanted-receipts-2chj"
     ]
+  },
+  {
+    "date": "2026-12-13",
+    "title": "PaperFigure Forensics: Multi-Image Duplicate and Tamper Detector",
+    "repo_name": "paper-figure-forensics",
+    "one_liner": "CLI and Streamlit app that extracts figures from academic PDFs, runs perceptual feature hashing, and uses Claude Vision to flag duplicated or spliced images.",
+    "engine": "llm",
+    "fit": 8,
+    "sources": [
+      "https://science.caseyhandmer.com/alzheimers/",
+      "http://arxiv.org/abs/2612.17347v1"
+    ]
   }
 ]
