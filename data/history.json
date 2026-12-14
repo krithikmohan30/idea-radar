@@ -362,5 +362,17 @@
       "https://science.caseyhandmer.com/alzheimers/",
       "http://arxiv.org/abs/2612.17347v1"
     ]
+  },
+  {
+    "date": "2026-12-14",
+    "title": "PCB Vision Extractor – Claude‑powered netlist generator",
+    "repo_name": "pcb-vision-extractor",
+    "one_liner": "A one‑command CLI that turns a photo of a PCB into a JSON netlist using Claude's vision model, demoable in seconds.",
+    "engine": "llm",
+    "fit": 7,
+    "sources": [
+      "http://arxiv.org/abs/2612.19037v1",
+      "https://api-docs.deepseek.com/zh-cn/updates/"
+    ]
   }
 ]
