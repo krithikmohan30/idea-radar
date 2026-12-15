@@ -374,5 +374,17 @@
       "http://arxiv.org/abs/2612.19037v1",
       "https://api-docs.deepseek.com/zh-cn/updates/"
     ]
+  },
+  {
+    "date": "2026-12-15",
+    "title": "claude-drift-profiler: Real-time context degradation and goal-drift analyzer for Anthropic SDK agents",
+    "repo_name": "claude-drift-profiler",
+    "one_liner": "A lightweight Python wrapper and Streamlit dashboard that intercepts Anthropic SDK agent loops to flag token inflation, repetitive tool retries, and semantic goal drift in real time.",
+    "engine": "llm",
+    "fit": 9,
+    "sources": [
+      "http://arxiv.org/abs/2612.22939v1",
+      "https://openai.com/index/meet-skydive/"
+    ]
   }
 ]
