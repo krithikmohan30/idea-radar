@@ -386,5 +386,17 @@
       "http://arxiv.org/abs/2612.22939v1",
       "https://openai.com/index/meet-skydive/"
     ]
+  },
+  {
+    "date": "2026-12-16",
+    "title": "loop-sentinel: Anti-Thrash Guard for Coding Agent Loops",
+    "repo_name": "loop-sentinel",
+    "one_liner": "A lightweight Python monitor that detects semantic code oscillation, test regression cycles, and runaway token burn in autonomous agent loops to abort doomed runs early.",
+    "engine": "llm",
+    "fit": 8,
+    "sources": [
+      "https://jonathannen.com/principles-of-loop-engineering/",
+      "https://go.dev/blog/llm-era"
+    ]
   }
 ]
