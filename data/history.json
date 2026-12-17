@@ -398,5 +398,17 @@
       "https://jonathannen.com/principles-of-loop-engineering/",
       "https://go.dev/blog/llm-era"
     ]
+  },
+  {
+    "date": "2026-12-17",
+    "title": "Claude Voice Agent – Speak, Get AI Answers Instantly",
+    "repo_name": "claude-voice-agent",
+    "one_liner": "A tiny Python CLI that captures your voice, sends it to Claude with optional tool use, and reads back the response, demoable in 30 seconds.",
+    "engine": "llm",
+    "fit": 7,
+    "sources": [
+      "https://github.com/walidboulanouar/freefall",
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+    ]
   }
 ]
