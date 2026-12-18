@@ -410,5 +410,17 @@
       "https://github.com/walidboulanouar/freefall",
       "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
     ]
+  },
+  {
+    "date": "2026-12-18",
+    "title": "LLM QuickBench – Claude vs Mistral Cost & Latency CLI",
+    "repo_name": "llm-quickbench",
+    "one_liner": "A fast CLI that measures latency, token usage, and cost of Claude and Mistral 5 Nano for any prompt, helping developers pick the right model instantly.",
+    "engine": "llm",
+    "fit": 7,
+    "sources": [
+      "https://mistral.ai/news/mistral-5/",
+      "https://www.anthropic.com/conjectures"
+    ]
   }
 ]
