@@ -422,5 +422,17 @@
       "https://mistral.ai/news/mistral-5/",
       "https://www.anthropic.com/conjectures"
     ]
+  },
+  {
+    "date": "2026-12-19",
+    "title": "Claude Offline Browser Q&A CLI – instant answers from local pages",
+    "repo_name": "claude-offline-browser-qa",
+    "one_liner": "A terminal tool that lets you ask Claude questions about any local HTML or Markdown file and get instant answers.",
+    "engine": "llm",
+    "fit": 7,
+    "sources": [
+      "https://offpunk.net/index.html",
+      "https://github.com/anthropics/rattle"
+    ]
   }
 ]
