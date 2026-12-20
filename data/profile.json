@@ -2,13 +2,6 @@
   "user": "krithikmohan30",
   "repos": [
     {
-      "name": "idea-creator",
-      "description": "Startup discovery framework, idea research and Repeat prototype",
-      "language": "Python",
-      "stars": 0,
-      "topics": []
-    },
-    {
       "name": "idea-radar",
       "description": "One portfolio-grade build idea in Telegram every morning, scored against my GitHub profile",
       "language": "Python",
@@ -23,6 +16,13 @@
         "python",
         "telegram-bot"
       ]
+    },
+    {
+      "name": "idea-creator",
+      "description": "Startup discovery framework, idea research and Repeat prototype",
+      "language": "Python",
+      "stars": 0,
+      "topics": []
     },
     {
       "name": "genai-customer-service-bot",

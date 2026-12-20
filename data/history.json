@@ -434,5 +434,17 @@
       "https://offpunk.net/index.html",
       "https://github.com/anthropics/rattle"
     ]
+  },
+  {
+    "date": "2026-12-20",
+    "title": "Claude Cost Guard – CLI to monitor and cap Claude API spend",
+    "repo_name": "claude-cost-guard",
+    "one_liner": "A tiny Python CLI that tracks Claude token usage in real time and enforces a budget, preventing surprise bills for developers.",
+    "engine": "llm",
+    "fit": 7,
+    "sources": [
+      "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "https://dev.to/aws-builders/i-tested-40-prompt-injection-attacks-on-my-aws-ai-sre-12-worked-then-i-fixed-it-1ojl"
+    ]
   }
 ]
