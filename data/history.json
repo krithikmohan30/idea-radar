@@ -446,5 +446,17 @@
       "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
       "https://dev.to/aws-builders/i-tested-40-prompt-injection-attacks-on-my-aws-ai-sre-12-worked-then-i-fixed-it-1ojl"
     ]
+  },
+  {
+    "date": "2026-12-21",
+    "title": "Claude API Proxy & Dashboard – Real‑time usage monitor and blocker",
+    "repo_name": "claude-api-proxy-dashboard",
+    "one_liner": "A tiny local proxy that logs every Claude request, visualizes traffic in a live dashboard, and lets you block calls without changing your code.",
+    "engine": "llm",
+    "fit": 7,
+    "sources": [
+      "https://github.com/LEXUGE/robotic",
+      "https://dev.to/thethirdcup/ai-agent-guardrails-the-cafes-new-barista-did-exactly-what-it-was-told-430"
+    ]
   }
 ]
