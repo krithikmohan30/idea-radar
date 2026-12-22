@@ -458,5 +458,17 @@
       "https://github.com/LEXUGE/robotic",
       "https://dev.to/thethirdcup/ai-agent-guardrails-the-cafes-new-barista-did-exactly-what-it-was-told-430"
     ]
+  },
+  {
+    "date": "2026-12-22",
+    "title": "Claude Tokenizer Explorer – instant token breakdown & cost preview",
+    "repo_name": "claude-tokenizer-explorer",
+    "one_liner": "A Streamlit app that shows how any prompt tokenizes across Claude models, estimates token costs, and warns about truncation for developers and workshop participants.",
+    "engine": "llm",
+    "fit": 7,
+    "sources": [
+      "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1"
+    ]
   }
 ]
