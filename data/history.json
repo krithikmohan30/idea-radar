@@ -470,5 +470,17 @@
       "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
       "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1"
     ]
+  },
+  {
+    "date": "2026-12-23",
+    "title": "Claude XSS Audit CLI – Instant web security report",
+    "repo_name": "claude-xss-audit-cli",
+    "one_liner": "A Python CLI that uses Claude to scan a website for XSS vulnerabilities and returns a concise remediation report for developers.",
+    "engine": "llm",
+    "fit": 7,
+    "sources": [
+      "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "https://dev.to/startupcafe/can-you-prove-why-your-ai-declined-a-customer-2p00"
+    ]
   }
 ]
