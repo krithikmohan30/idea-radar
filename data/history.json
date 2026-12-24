@@ -482,5 +482,17 @@
       "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
       "https://dev.to/startupcafe/can-you-prove-why-your-ai-declined-a-customer-2p00"
     ]
+  },
+  {
+    "date": "2026-12-24",
+    "title": "claude-json-healer: AST Repair Middleware for Anthropic SDK",
+    "repo_name": "claude-json-healer",
+    "one_liner": "A Python middleware for the Anthropic SDK that intercept malformed or truncated JSON outputs, repairs them via AST completion, and prevents wasted retry tokens.",
+    "engine": "llm",
+    "fit": 8,
+    "sources": [
+      "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+      "https://dev.to/gde/dont-copy-my-claudemd-install-the-synthetic-scars-sourdough-starter-kit-instead-4kdb"
+    ]
   }
 ]
