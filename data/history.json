@@ -494,5 +494,17 @@
       "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
       "https://dev.to/gde/dont-copy-my-claudemd-install-the-synthetic-scars-sourdough-starter-kit-instead-4kdb"
     ]
+  },
+  {
+    "date": "2026-12-25",
+    "title": "Claude Glass – Instant vision assistant for AR prototypes",
+    "repo_name": "claude-glass-demo",
+    "one_liner": "A Streamlit app that sends webcam frames to Claude’s vision model and returns annotated descriptions, mimicking a smart‑glasses AI in seconds.",
+    "engine": "llm",
+    "fit": 7,
+    "sources": [
+      "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+      "http://arxiv.org/abs/2612.41455v1"
+    ]
   }
 ]
