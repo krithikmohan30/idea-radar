@@ -506,5 +506,17 @@
       "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
       "http://arxiv.org/abs/2612.41455v1"
     ]
+  },
+  {
+    "date": "2026-12-26",
+    "title": "Claude Risk Auditor – CLI for high‑risk tool call detection",
+    "repo_name": "claude-risk-auditor",
+    "one_liner": "A fast command‑line scanner that analyses Claude agents and flags dangerous tool invocations for developers and ops teams.",
+    "engine": "llm",
+    "fit": 7,
+    "sources": [
+      "https://dev.to/sarvar_04/i-gave-an-ai-agent-delete-rights-in-my-aws-account-it-went-for-prod-6-times-15d0",
+      "https://www.openwall.com/lists/oss-security/2026/12/24/12"
+    ]
   }
 ]
